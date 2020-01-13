@@ -10,11 +10,18 @@ Para convertir a una vista cualquiera en un dashlet, es necesario incluir el plu
 
 `plugins: ['Dashlet']`
 
-Este plugin se encuentra en `include/javascript/sugar7/plugins/Dashlet.js`.
+Este plugin se encuentra en `include/javascript/sugar7/plugins/Dashlet.js` y lo que hace es:
+* Configura la altura máxima del dashlet
+* Preconfigura la variable **settings**, extrayéndola del metadata
+* Agrega las vistas de configuración y previsualización
+* Agrega el tracker de analytics
+* Ejecuta la función **initDashlet**
 
 ### Función initialize
 Es la función que se ejecuta al comienzo en cualquier vista de Sugar.
+
 ### Función initDashlet
+
 
 ### Función loadData
 Es la función que se encargará de obtener la información que mostraremos en el dashlet.
