@@ -3,6 +3,7 @@ Un dashlet es una vista de Sidecar, que tiene incorporado el comportamiento nece
 
 Al igual que cualquier vista normal, estos archivos deben tener el mismo nombre y estar ubicados en una carpeta de igual nombre dentro de `custom/clients/base/views`.
 
+# Archivos de un dashlet
 ## Metadata
 
 El archivo de metadata consta de un array con dos elementos:
