@@ -87,3 +87,4 @@ Es la función que se encargará de obtener la información que mostraremos en n
 
 
 ## Tipos de dashlet nativos
+Sugar ofrece más de un tipo de dashlet nativo con funcionalidades ya programadas, que podemos extender y utilizar a nuestro gusto.
