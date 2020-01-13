@@ -80,10 +80,10 @@ Este plugin se encuentra en `include/javascript/sugar7/plugins/Dashlet.js` y lo 
 Es la función que se ejecuta al comienzo en cualquier vista de Sugar. En el caso de un dashlet, es la función encargada de agregar el plugin **Dashlet**. No es recomendable incluir lógica propia del dashlet en esta función.
 
 ### Función initDashlet
-
+Es la primer función que se ejecuta al cargar el dashlet, luego de la función initialize, ya que se ejecuta desde el plugin de Sidecar. Es donde debe ir la lógica propia de inicialización del dashlet para cualquiera de las tres vistas que lo conforman.
 
 ### Función loadData
-Es la función que se encargará de obtener la información que mostraremos en el dashlet.
+Es la función que se encargará de obtener la información que mostraremos en nuestra vista principal del dashlet.
 
 
 ## Tipos de dashlet nativos
