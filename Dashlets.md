@@ -1,7 +1,8 @@
 # Introducción
 Un dashlet es una vista de Sidecar, que tiene incorporado el comportamiento necesario para poder ser agregada a un tablero de mando. Por lo tanto, para crear un dashlet hacen falta tres archivos: el metadata (_**php**_), el controlador (**_js_**) y el template (**_hbs_**).
 ## Metadata
-`$viewdefs['base']['view']['rssfeed'] = array(
+```php
+$viewdefs['base']['view']['rssfeed'] = array(
     'dashlets' => array(
         array(
             'label' => 'LBL_RSS_FEED_DASHLET',
@@ -46,7 +47,8 @@ Un dashlet es una vista de Sidecar, que tiene incorporado el comportamiento nece
             ),
         ),
     ),
-);`
+);
+```
 ## Controlador
 El dashlet se compone en realidad de tres vistas:
 * **Preview:** Es la vista que aparece al previsualizar el dashlet en la lista de dashlets disponibles.
