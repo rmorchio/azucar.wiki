@@ -77,7 +77,7 @@ Este plugin se encuentra en `include/javascript/sugar7/plugins/Dashlet.js` y lo 
 * Ejecutar la función **initDashlet**
 
 ### Función initialize
-Es la función que se ejecuta al comienzo en cualquier vista de Sugar.
+Es la función que se ejecuta al comienzo en cualquier vista de Sugar. En el caso de un dashlet, es la función encargada de agregar el plugin **Dashlet**. No es recomendable incluir lógica propia del dashlet en esta función.
 
 ### Función initDashlet
 
