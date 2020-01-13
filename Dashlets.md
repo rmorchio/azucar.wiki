@@ -6,7 +6,7 @@ Al igual que cualquier vista normal, estos archivos deben tener el mismo nombre 
 # Archivos de un dashlet
 ## Metadata
 
-El archivo de metadata consta de un array con dos elementos:
+El archivo de metadata es el encargado de declarar a la vista como dashlet y consta de un array con dos elementos:
 * **dashlets:** Contiene la declaración de la vista como dashlet junto con su etiqueta, descripción y la posibilidad de presetear valores a las variables de las vistas de configuración y previsualización.
 * **panels:** Contiene los paneles y campos de la vista de configuración.
 
@@ -86,6 +86,7 @@ Es la primer función que se ejecuta al cargar el dashlet, luego de la función 
 ### Función loadData
 Es la función que se encargará de obtener la información que mostraremos en nuestra vista principal del dashlet.
 
+### Buenas prácticas 
 
 ## Tipos de dashlet nativos
 Sugar ofrece más de un tipo de dashlet nativo con funcionalidades ya programadas, que podemos extender y utilizar a nuestro gusto.
