@@ -57,7 +57,9 @@ El dashlet se compone en realidad de tres vistas:
 ### Plugin de Sidecar
 Para convertir a una vista cualquiera en un dashlet, es necesario incluir el plugin **Dashlet** a la misma. Esto se hace agregando el nombre del plugin a la variable global **plugins** de nuestra vista.
 
-`plugins: ['Dashlet']`
+```
+plugins: ['Dashlet']
+```
 
 Este plugin se encuentra en `include/javascript/sugar7/plugins/Dashlet.js` y lo que hace es:
 * Configurar la altura máxima del dashlet
