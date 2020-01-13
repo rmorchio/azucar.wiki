@@ -1,6 +1,14 @@
 # Introducción
 Un dashlet es una vista de Sidecar, que tiene incorporado el comportamiento necesario para poder ser agregada a un tablero de mando. Por lo tanto, para crear un dashlet hacen falta tres archivos: el metadata (_**php**_), el controlador (**_js_**) y el template (**_hbs_**).
+
+Al igual que cualquier vista normal, estos archivos deben tener el mismo nombre y estar ubicados en una carpeta de igual nombre dentro de `custom/clients/base/views`.
+
 ## Metadata
+
+El archivo de metadata consta de un array con dos elementos:
+* **dashlets:** Contiene la declaración de la vista como dashlet junto con su etiqueta, descripción y la posibilidad de presetear valores a las variables de las vistas de configuración y previsualización.
+* **panels:** Contiene los paneles y campos de la vista de configuración.
+
 ```php
 $viewdefs['base']['view']['rssfeed'] = array(
     'dashlets' => array(
@@ -55,7 +63,7 @@ El dashlet se compone en realidad de tres vistas:
 * **Configuración:** Es la vista que aparece al agregar un dashlet por primera vez, o al hacer clic en Editar.
 * **Vista del dashlet:** Es la vista del dashlet en sí, cuyo comportamiento y apariencia tendremos que programar.
 ### Plugin de Sidecar
-Para convertir a una vista cualquiera en un dashlet, es necesario incluir el plugin **Dashlet** a la misma. Esto se hace agregando el nombre del plugin a la variable global **plugins** de nuestra vista.
+Para hacer que una vista cualquiera funcione como dashlet, es necesario incluir el plugin **Dashlet** a la misma. Esto se hace agregando el nombre del plugin a la variable global **plugins** de nuestra vista.
 
 ```
 plugins: ['Dashlet']
