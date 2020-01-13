@@ -60,9 +60,9 @@ $viewdefs['base']['view']['rssfeed'] = array(
 ```
 ## Controlador
 El dashlet se compone en realidad de tres vistas:
-* **Preview:** Es la vista que aparece al previsualizar el dashlet en la lista de dashlets disponibles.
+* **Preview (previsualización):** Es la vista que aparece al previsualizar el dashlet en la lista de dashlets disponibles.
 * **Configuración:** Es la vista que aparece al agregar un dashlet por primera vez, o al hacer clic en Editar.
-* **Vista del dashlet:** Es la vista del dashlet en sí, cuyo comportamiento y apariencia tendremos que programar.
+* **Visualización:** Es la vista del dashlet en sí, cuyo comportamiento y apariencia tendremos que programar.
 ### Plugin de Sidecar
 Para hacer que una vista cualquiera funcione como dashlet, es necesario incluir el plugin **Dashlet** a la misma. Esto se hace agregando el nombre del plugin a la variable global **plugins** de nuestra vista.
 
@@ -83,8 +83,20 @@ Es la función que se ejecuta al comienzo en cualquier vista de Sugar. En el cas
 ### Función initDashlet
 Es la primer función que se ejecuta al cargar el dashlet, luego de la función _initialize_, ya que se ejecuta desde el plugin de Sidecar. Es donde debe ir la lógica propia de inicialización del dashlet para cualquiera de las tres vistas que lo conforman.
 
+Para saber si estamos en la vista de configuración, debemos consultar si existe `this.meta.config`:
+```
+if (this.meta.config) {}
+```
+Para saber si estamos en la vista de previsualización, debemos consultar si existe `this.meta.preview`:
+```
+if (this.meta.preview) {}
+```
+
+Si no se cumplen las condiciones de arriba, entonces estamos en la vista de visualización.
+
+
 ### Función loadData
-Es la función que se encargará de obtener la información que mostraremos en nuestra vista principal del dashlet.
+Es la función que se encargará de obtener la información que mostraremos en nuestra vista de visualización del dashlet.
 
 ### Buenas prácticas 
 
