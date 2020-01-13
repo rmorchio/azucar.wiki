@@ -84,11 +84,12 @@ Es la función que se ejecuta al comienzo en cualquier vista de Sugar. En el cas
 Es la primer función que se ejecuta al cargar el dashlet, luego de la función _initialize_, ya que se ejecuta desde el plugin de Sidecar. Es donde debe ir la lógica propia de inicialización del dashlet para cualquiera de las tres vistas que lo conforman.
 
 Para saber si estamos en la vista de configuración, debemos consultar si existe `this.meta.config`:
-```
+```php
 if (this.meta.config) {}
 ```
+
 Para saber si estamos en la vista de previsualización, debemos consultar si existe `this.meta.preview`:
-```
+```php
 if (this.meta.preview) {}
 ```
 
