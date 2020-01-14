@@ -103,3 +103,8 @@ Es la función que se encargará de obtener la información que mostraremos en n
 
 ## Tipos de dashlet nativos
 Sugar ofrece más de un tipo de dashlet nativo con funcionalidades ya programadas, que podemos extender y utilizar a nuestro gusto.
+
+### Tabbed dashlet o dashlet tabulado
+Es un dashlet base que combina vista de lista con pestañas y puede encontrarse bajo el nombre **tabbed-dashlet**. Tiene la particularidad de combinar vista de lista con pestañas, permitiendo para cada pestaña aplicar un filtro distinto e incluso mostrar registros de distintos módulos por pestaña. Con la suficiente intervención podrían incluso mostrarse colecciones mixtas, es decir, listas de registros de distintos módulos combinados.
+
+Un dashlet que extiende al tabbed dashlet es el de tareas activas (**active-tasks**). Analizar el código del mismo puede ser útil para crear nuevos dashlets extendiendo al dashlet tabulado.
